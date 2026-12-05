@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "About",
@@ -11,9 +12,20 @@ export default function AboutPage() {
       <h1 className="font-serif font-semibold text-5xl text-charcoal mb-6 text-center">About</h1>
       <div className="petal-chain max-w-xs mx-auto mb-14" aria-hidden="true" />
 
+      <div className="max-w-72 mx-auto mb-14">
+        <Image
+          src="/images/artist/garden.jpg"
+          alt="Debasree Saha in her garden, wearing a sari"
+          width={1200}
+          height={1600}
+          sizes="288px"
+          className="canvas-shadow w-full h-auto"
+        />
+      </div>
+
       <div className="font-sans text-charcoal/70 leading-relaxed text-lg space-y-6">
         <p>
-          I was born in 1967 in Bangladesh. When I was three, our family moved to India,
+          I was born in Bangladesh. When I was three, our family moved to India,
           to Calcutta, where my aunts and uncle were already living. My grandfather&rsquo;s
           business was in Chittagong. I finished 12th grade in Calcutta.
         </p>
@@ -21,6 +33,14 @@ export default function AboutPage() {
           I am also called Paira as a second name, it means pigeon in Bengali.
           My two sisters also have second names after birds.
         </p>
+        <Image
+          src="/images/artist/young.jpg"
+          alt="Debasree Saha as a young woman, leaning on a bookshelf"
+          width={1200}
+          height={976}
+          sizes="(max-width: 640px) 100vw, 288px"
+          className="canvas-shadow w-full h-auto sm:float-right sm:w-72 sm:ml-8 sm:mb-4"
+        />
         <p>
           In the middle of my first year of college, I got a chance to go to the former
           Soviet Union, Russia. I used to read many storybooks and history, and I am a
@@ -43,8 +63,8 @@ export default function AboutPage() {
           I am doing.
         </p>
         <p>
-          I paint human figures, beautiful faces, flowers, plants, and pet animals. Now
-          I am 56; I have raised three children well and took care of one grandson. They
+          I paint human figures, beautiful faces, flowers, plants, and pet animals. I have
+          raised three children well and took care of one grandson. They
           have become beautiful human beings. I feel complete. Looking at my paintings,
           people will know my vibrant and bold character, and at the same time, my soft
           and beautiful heart.
